@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello there, I’m Christine! 👋
 
-<!--
-**christineccy01/christineccy01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a tech graduate passionate about building **accessible, inclusive, and socially impactful digital solutions**.  
+I believe technology should empower people from all backgrounds, and I enjoy working on products that combine **empathy, thoughtful design, and innovation**.
+When I'm not designing or developing, I can usually be found drawing, playing games, or sleeping~ 🤭 
 
-Here are some ideas to get you started:
+## 🌱 Interests
+- Accessibility & inclusive product design  
+- Social impact & ethical technology  
+- Human-centred tech innovation  
+- AI-driven and interactive solutions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Programming Languages: Python, JavaScript, TypeScript, SQL, R, Java, C
+- Frameworks/Libraries: Next.js, Node.js, React, Pytorch
+
+## 📫 Let’s Connect!
+- LinkedIn: *https://www.linkedin.com/in/christine-chiong-cy01/*  
