@@ -3,13 +3,7 @@
 I’m passionate about building **accessible, inclusive, and socially impactful digital solutions**.  
 I believe technology should empower people from all backgrounds, and I enjoy working on products that combine **empathy, thoughtful design, and innovation**.
 When I'm not designing or developing, I can usually be found drawing, playing games, or sleeping~ 🤭 
-
-## My Interests 🌱
-- Accessibility & inclusive product design  
-- Social impact & ethical technology  
-- Human-centred tech innovation  
-- Cute and cozy stuff 😚
-- Turtles and Psyducks! 🐢🦆
+I also love cute and cozy stuff and might have an obsession with turtles and Psyducks... 😚🐢🦆
 
 ## My Tech Stack 🛠 
 - Programming Languages: Python, JavaScript, TypeScript, SQL, R, Java, C
