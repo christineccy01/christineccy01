@@ -1,6 +1,6 @@
 # Hello there, I’m Christine! 👋
 
-I’m passionate about building **accessible, inclusive, and socially impactful digital solutions**.  
+I’m passionate about building **accessible, inclusive, and socially impactful digital solutions**.
 I believe technology should empower people from all backgrounds, and I enjoy working on products that combine **empathy, thoughtful design, and innovation**.
 When I'm not designing or developing, I can usually be found drawing, playing games, or sleeping~ 🤭 
 I also love cute and cozy stuff and might have an obsession with turtles and Psyducks... 😚🐢🦆
