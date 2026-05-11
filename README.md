@@ -15,5 +15,5 @@ I also love cute and cozy stuff and might have an obsession with turtles and Psy
 - Scentelli: *https://5120-onboarding-tm1.vercel.app/*
 
 ## Let’s Connect! 📫
-- LinkedIn: *https://www.linkedin.com/in/christine-chiong-cy01/*  
+- LinkedIn: *https://www.linkedin.com/in/christinechiong/*  
 - Email: *christineccy01@gmail.com*
